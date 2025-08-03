@@ -1,0 +1,7 @@
+{
+    "require": {
+        "robthree/twofactorauth": "^3.0",
+        "mpdf/mpdf": "^6.1",
+        "phpoffice/phpword": "^1.3"
+    }
+}
